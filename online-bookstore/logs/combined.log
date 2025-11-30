@@ -1,0 +1,3 @@
+{"level":"info","message":"MongoDB Connected: ac-pm1v4ak-shard-00-00.0fj0ry9.mongodb.net","service":"bookstore-api","timestamp":"2025-11-30T09:48:11.554Z"}
+{"level":"info","message":"Server running on port 5000 in development mode","service":"bookstore-api","timestamp":"2025-11-30T09:48:11.560Z"}
+{"level":"info","message":"API Documentation available at: http://localhost:5000/api/v1/docs","service":"bookstore-api","timestamp":"2025-11-30T09:48:11.560Z"}
